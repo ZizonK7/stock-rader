@@ -1068,3 +1068,23 @@ covers = ["coin_fund_flow_usdm"]
 official = false
 added = 2026-12-01
 note = "2026-12-01 수급 조사가 새로 씀(11-22 아침 조사도 썼음). farside가 Cloudflare로 막힐 때 일별 합계(백만 달러)를 준다 — 판단 때 값은 전 미국 거래일까지(12-01 아침엔 11-27까지). 주소 끝 달 이름을 바꿔 쓴다"
+
+[[place]]
+id = "P_naver_kpi200_integration"
+name = "네이버 증권 모바일 코스피200 지수 통합 응답 (구성 종목 투자자별 순매수·프로그램 매매)"
+url = "https://m.stock.naver.com/api/index/KPI200/integration"
+angle = "수급"
+covers = ["kpi200_foreign_net_krw100m", "program_nonarb_krw100m"]
+official = false
+added = 2026-12-02
+note = "2026-12-02 한국 묶음 2차 조사가 새로 씀. 키 없이 curl로 열리고 전일 코스피200 구성 종목의 외국인·개인·기관 순매수(억 원으로 보임 — 단위 표기 없음)와 프로그램 비차익·차익이 나온다(12-01 외국인 +9,398억, 비차익 +1,606억). 코스피 전체 값(P_naver_index_integration)과 함께 본다"
+
+[[place]]
+id = "P_nyse_holidays"
+name = "NYSE 거래 시간·휴장 일정표"
+url = "https://www.nyse.com/markets/hours-calendars"
+angle = "일정·예상치"
+covers = ["S_q_holiday_season"]
+official = true
+added = 2026-12-02
+note = "2026-12-02 일정 조사가 새로 씀(P_fidelity_holidays가 403으로 막힘). 추수감사절(2026-11-26)·조기 폐장(11-27)·2027-01-01 휴장 표가 있어 연말 계절 창의 첫날·끝날을 정하는 공식 출처"
