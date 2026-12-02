@@ -42,3 +42,5 @@
 {"kind": "lesson", "id": "lesson:2026-12-01:1", "run": "2026-12-01", "root": "L15", "type": "같음", "reviews": ["review:2026-11-24:hand:069500:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-01:2", "run": "2026-12-01", "root": "L05", "type": "같음", "reviews": ["review:2026-11-28:hand:069500:1"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-01:3", "run": "2026-12-01", "root": "L06", "type": "같음", "reviews": ["review:2026-11-30:hand:145020:1"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-02:1", "run": "2026-12-02", "root": "L15", "type": "같음", "reviews": ["review:2026-11-25:hand:069500:5"], "tried": {"나아짐": 0, "모름": 1, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-02:2", "run": "2026-12-02", "root": "L11", "type": "같음", "reviews": ["review:2026-11-25:hand:360750:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
