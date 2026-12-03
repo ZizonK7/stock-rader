@@ -293,6 +293,18 @@ ask = "오늘(판단 날)이 미국 추수감사절(11월 넷째 목요일) 앞 
 note = "2026-11-27 세움(매일 실행 2차 조사, 씨앗 Q_holiday_season_up의 조건). 날짜로 정해지는 상태라 해마다 약 6주만 '예'다 — 관련 있는 날(11월 셋째 주~1월 둘째 주)만 묻는다. 세운 날(11-27) 값은 예(2026년 추수감사절 11-26, 창 11-24~2027-01-05)"
 
 [[state]]
+id = "S_q_coin_drop_day"
+text = "판단 때 가격이 직전 끝난 일봉 종가보다 그 대상의 최근 250봉 하루 흔들림의 2.5배 넘게 낮다"
+known_before = true
+serves = "G_timing"
+read_by = "조사"
+angle = "간밤 반응"
+answers = ["예", "아니오", "모름"]
+number = { from = "coin_day_pct", per = "coin_sd250_pct", rule = "<= -2.5", unit = "최근 250봉 하루 흔들림의 배수(− = 내림)" }
+ask = "코인(업비트 원화 비트코인)의 판단 때 가격이 직전 끝난 일봉(09:00 마감) 종가보다 몇 % 움직였나 → coin_day_pct(업비트 현재가 응답의 signed_change_rate × 100과 시각). 그 대상 최근 250봉 일봉 종가 → 종가 하루 변화의 표준편차(%) → coin_sd250_pct(계산 방법을 적는다)"
+note = "2026-12-04 세움(매일 실행 2차 조사, 씨앗 Q_big_drop_rebound의 조건). 2.5배는 이 저장소 시세 셈(Q_big_drop_rebound note)에서 고른 문턱이고, 세운 날 값(업비트 07:18 −7.66% ÷ 1.71% = −4.5배)을 본 뒤 정했으므로 그날이 '예'인 것은 안다. 숫자가 있는 날 = 관련 있는 날"
+
+[[state]]
 id = "S_q_foreign_net"
 text = "판단 직전 거래일 국내 주식시장 전체의 외국인 순매수(사면 +, 팔면 −)가 최근 20거래일 외국인 일별 순매수의 표준편차보다 컸다"
 known_before = true
@@ -603,6 +615,26 @@ url = "https://finance.yahoo.com/news/why-thanksgiving-week-is-typically-bullish
 kind = "연구"
 strength = "낮음"
 note = "2026-11-27 매일 실행 메인이 본문을 열어 숫자 확인(80%·2.57%·1950년부터, 게재 2023-11-22). 동료 심사 연구가 아니라 계절성 연감 통계를 옮긴 해설이고 표본은 75번 남짓의 해라 강도 낮음. 같은 날 2차 조사가 다른 증권사 통계(추수감사절~연말 71%, 평균 +1.46%)도 검색 요약으로 전했으나 원문 미확인이라 근거로 쓰지 않음"
+
+[[fact]]
+id = "F_lit_btc_extreme_reversal"
+text = "대표 코인의 하루 수익이 크게 음(−3·5·7% 문턱)이었던 뒤 1·3·5일 동안 되오른 빈도가 여러 문턱·기간에서 50%보다 유의하게 높았다. 다만 양·음 극단 뒤 평균 수익의 차이는 대개 유의하지 않았고, 크지 않은 양의 극단 뒤에는 같은 쪽으로 이어졌다(2014-09~2026-07 일봉)"
+checked = 2026-12-04
+source = "연구 — Memon, Anklesaria-Dalal, Mishra (2026), Do Extreme Bitcoin Price Movements Persist or Reverse? Evidence from Daily Bitcoin Returns, International Journal For Multidisciplinary Research 8(4), doi:10.36948/ijfmr.2026.v08i04.86388"
+url = "https://api.crossref.org/works/10.36948/ijfmr.2026.v08i04.86388"
+kind = "연구"
+strength = "낮음"
+note = "2026-12-04 매일 실행 메인이 Crossref 서지·초록을 열어 확인. 학술지 영향력이 크지 않고 평균 차이가 유의하지 않아 강도 낮음. 반대 근거 F_lit_crypto_abnormal_mom"
+
+[[fact]]
+id = "F_lit_crypto_abnormal_mom"
+text = "반대 근거: 하루 이상 수익(비정상적으로 큰 하루 움직임)이 난 날과 그다음 날 코인 시간봉 수익은 그 쪽으로 이어졌다(모멘텀). 예외로 대표 코인의 양의 이상 수익 뒤와 둘째 코인의 음의 이상 수익 뒤에는 거꾸로 갔다(2015-01~2019-09)"
+checked = 2026-12-04
+source = "연구 — Caporale, Plastun (2020), Momentum effects in the cryptocurrency market after one-day abnormal returns, Financial Markets and Portfolio Management 34, 251–266, doi:10.1007/s11408-020-00357-1"
+url = "https://api.crossref.org/works/10.1007/s11408-020-00357-1"
+kind = "연구"
+strength = "보통"
+note = "2026-12-04 매일 실행 메인이 Crossref 서지·초록을 열어 확인. Q_big_drop_rebound(씨앗)의 반대 근거 — 대표 코인 음의 이상 수익 뒤는 다음 날도 같은 쪽이라고 보고"
 
 # ---------- 규칙 (방법이 붙은 가설) ----------
 [[rule]]
@@ -971,6 +1003,21 @@ seen_until = "2026-11-27"
 seed = true
 note = "2026-11-27 세움(매일 실행 2차 조사, 씨앗). 2차 조사가 미국 묶음의 오를 까닭으로 찾았고 메인이 해설 본문을 열어 숫자를 확인했다. 반대 까닭(11월 미국 현물 코인 상품 유출·AI 반도체 급락 여진, 12-09 연준 인상 확률 93.5%)이 같은 날 있었다. 근거는 해외 대형주 지수의 약 6주 수익이라 국내 주식(범위 equity)과 4주 기간은 넓혀 적용한 것이다 — 틀리면 '해외에서 값이 정해지는 것'으로 범위를 좁힌다. 중간선거 뒤 씨앗 Q_midterm_after와 2026-11-24~12-01이 겹쳐 같은 날 같은 쪽으로 켜진다 — 겹친 날은 둘을 따로 셀 수 없으니(L09) 12-02 뒤 이 씨앗만 켜진 날로 가른다. 해마다 약 6주만 '예'라 양쪽 5구간이 차려면 오래 걸린다(씨앗으로만 둔다). 2026-11-27 뒤 판단으로만 시험"
 claims = [{ on = "up_odds", dir = "up", when = "예", scope = "equity", span = ["4주"], reason = "연말 계절 창의 새 돈과 줄어든 매도" }]
+
+[[hypothesis]]
+id = "Q_big_drop_rebound"
+text = "현금흐름이 없는 자산이 판단 직전 하루에 평소 하루 흔들림의 2.5배 넘게 떨어졌으면, 다음 봉에 오를 확률이 높다"
+source = "연구 — 하루 극단 하락 뒤 짧은 기간 되돌림 빈도 (F_lit_btc_extreme_reversal); 반대 근거 하루 이상 수익 뒤 다음 날 같은 쪽 (F_lit_crypto_abnormal_mom)"
+reason = "청산이 몰리고 겁먹고 판 몫이 하루에 지나치게 나오면, 그다음 봉에 일부가 되돌아온다"
+read_by = "조사"
+conditions = ["S_q_coin_drop_day"]
+evidence = ["F_lit_btc_extreme_reversal"]
+strength = "낮음"
+check = ["research_direction"]
+seen_until = "2026-12-04"
+seed = true
+note = "2026-12-04 세움(매일 실행 2차 조사, 씨앗). 12-03 09:00 → 12-04 07:18 업비트 −7.66%(최근 250봉 하루 흔들림 1.71%의 −4.5배, 장중 저가 70,108,000원). 까닭 보도는 해킹이 아니라 양자 컴퓨터·AI의 암호 위협 공포(12-03 미 정부 기관의 양자내성 암호 전환 권고·빅테크 경고 보도), 24시간 선물 청산 약 18.5억~22억 달러(기사 집계). 2차 조사가 근거 논문 둘을 찾았고 메인이 Crossref 초록으로 대조했다 — 반전 쪽(F_lit_btc_extreme_reversal, 강도 낮음)과 반대 쪽(F_lit_crypto_abnormal_mom: 대표 코인 음의 이상 수익 다음 날도 같은 쪽). 이 저장소 시세(2021~2026-11 일봉: 앞 일봉 시가→종가가 그때 250봉 하루 흔들림의 −2.5배보다 작은 40일)로 다음 일봉 시가→종가가 오른 날 27(67.5%), 다음 날 움직임 크기 가운데 평소의 0.78배, 7일 뒤 오른 날 19(47.5%)라 기간을 다음 봉 하나로만 둔다. 2.5배 문턱은 그 셈에서 고른 값이고 오늘 값을 본 뒤 정했다. 근거가 엇갈리고 문헌 강도가 낮아 0.05 안팎만 건다. 반대 까닭(새 근본 공포가 까닭인 날은 이어질 수 있다, 11월 현물 상품 사상 최대 월간 유출 62억 달러)이 같은 날 있었다 — 틀리면 '까닭이 새 근본 위협(기술·규제)인 날'과 '청산 몰림만인 날'로 쪼갠다(L10). 2026-12-04 뒤 판단으로만 시험"
+claims = [{ on = "up_odds", dir = "up", when = "예", scope = "no_cashflow", span = ["다음"], reason = "하루에 지나치게 판 몫이 다음 봉에 일부 되돌아온다" }]
 
 [[hypothesis]]
 id = "H_hand_vs_calc"

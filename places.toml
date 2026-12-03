@@ -1100,6 +1100,26 @@ added = 2026-12-03
 note = "2026-12-03 간밤 조사가 새로 씀(12-02 아침에도 메인이 같은 매체 기사로 값을 찾음). 07시 무렵 기사 본문에 코스피200 야간선물의 새벽 시각 값(12-03 03:41 836.40, 주간 종가 대비 +0.67%)과 고가·저가가 나온다 — 06:00 마감 값은 아니라 그 뒤 값(EWY 장후·미국 지수 선물)을 같이 본다(L14). 네이버 뉴스 검색(P_naver_news_search '코스피 야간선물' 최신순)으로 찾는다. ask:2026-11-27:1의 '마감 값' 출처는 아직 아니다"
 
 [[place]]
+id = "P_upbit_ticker"
+name = "업비트 현재가 응답 (원화 비트코인, 전일 09:00 종가 대비 등락)"
+url = "https://api.upbit.com/v1/ticker?markets=KRW-BTC"
+angle = "간밤 반응"
+covers = ["S_q_coin_drop_day", "coin_day_pct", "coin_24h_pct"]
+official = true
+added = 2026-12-04
+note = "2026-12-04 간밤 조사가 새로 썼고 메인이 씨앗 S_q_coin_drop_day 숫자(signed_change_rate × 100 = 직전 끝난 일봉 종가 대비 판단 때 등락)를 여기서 받음. curl로 열림. coin_sd250_pct는 시세 파일로 계산한다"
+
+[[place]]
+id = "P_fss_press"
+name = "금융감독원 보도자료 목록"
+url = "https://www.fss.or.kr/fss/bbs/B0000188/list.do?menuNo=200218"
+angle = "공시·뉴스"
+covers = ["S_q_margin_relief", "S_q_stab_fund"]
+official = true
+added = 2026-12-04
+note = "2026-12-04 공시·뉴스 조사가 새로 씀 — curl로 목록(날짜·제목)이 열림. 같은 날 금융위 보도자료(P_fsc_press)는 TLS 연결 실패라 당국 발표를 보는 대신 곳으로 둔다"
+
+[[place]]
 id = "P_fsc_press"
 name = "금융위원회 보도자료 목록"
 url = "https://www.fsc.go.kr/no010101"
