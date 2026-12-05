@@ -114,9 +114,10 @@ id = "P_yonhap"
 name = "연합뉴스 경제"
 url = "https://www.yna.co.kr/economy/all"
 angle = "공시·뉴스"
-covers = ["S_q_bigcap_earnings"]
+covers = ["S_q_bigcap_earnings", "S_q_overnight_gap", "kr_overnight_pct"]
 official = false
 added = 2026-10-21
+note = "2026-12-06 메인이 씀: 일요일 06:00 '마켓인사이트' 주간 기사(네이버 뉴스 001 언론사 본문, 예 n.news.naver.com/mnews/article/001/0016482301) 본문에 금요일 밤 코스피200 야간선물 마감 등락(+1.60%)이 있었다 — 토요일 아침엔 마감 값을 어디서도 못 찾았다(ask:2026-11-27:1). 목록 화면이 아니라 기사 본문을 curl로 연다"
 
 [[place]]
 id = "P_reuters_markets"
