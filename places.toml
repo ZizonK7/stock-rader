@@ -1129,3 +1129,24 @@ covers = ["S_q_stab_fund", "S_q_margin_relief"]
 official = true
 added = 2026-12-03
 note = "2026-12-03 공시·뉴스 조사가 새로 시도. curl은 TLS 오류, WebFetch로 첫 페이지(12-01·12-02 10건)가 열렸다 — 증안펀드·담보비율 결정의 공식 원문 자리. 앞 페이지 넘기기는 아직 확인 전"
+
+[[place]]
+id = "P_yna_economy_rss"
+name = "연합뉴스 경제 RSS"
+url = "https://www.yna.co.kr/rss/economy.xml"
+angle = "공시·뉴스"
+covers = ["S_q_stab_fund", "S_q_margin_relief"]
+official = false
+added = 2026-12-07
+note = "2026-12-07 공시·뉴스 조사가 새로 씀 — curl로 제목·시각이 열림(12-07 06:00대 제목). Google 뉴스 RSS가 'Sorry'로 막힐 때(ask:2026-11-26:1) 국내 경제 속보 제목을 받는 대신 곳. 이날은 증안펀드·담보비율 새 발표 없음을 확인하는 데 씀"
+
+[[place]]
+id = "P_hankyung_finance_rss"
+name = "한국경제 증권 RSS"
+url = "https://www.hankyung.com/feed/finance"
+angle = "공시·뉴스"
+covers = ["S_q_earnings_beat", "S_q_stab_fund", "S_q_exchange_hack"]
+official = false
+added = 2026-12-07
+note = "2026-12-07 공시·뉴스 조사가 새로 씀 — curl로 증권 기사 제목 14건(07:07까지)이 열림. Google 뉴스 RSS가 막힐 때 국내 증권 속보 제목을 받는 대신 곳. 이날은 실적 발표·증안펀드 결정·거래소 해킹 없음 확인에 씀"
+
