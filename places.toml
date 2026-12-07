@@ -1150,3 +1150,13 @@ official = false
 added = 2026-12-07
 note = "2026-12-07 공시·뉴스 조사가 새로 씀 — curl로 증권 기사 제목 14건(07:07까지)이 열림. Google 뉴스 RSS가 막힐 때 국내 증권 속보 제목을 받는 대신 곳. 이날은 실적 발표·증안펀드 결정·거래소 해킹 없음 확인에 씀"
 
+
+[[place]]
+id = "P_fedratecalc_monthly"
+name = "FedRateCalc 미국 경제 일정(월별)"
+url = "https://fedratecalc.com/us-economic-calendar/december-2026/"
+angle = "일정·예상치"
+covers = ["S_q_event_soon"]
+official = false
+added = 2026-12-08
+note = "2026-12-08 미국 묶음 2차 조사가 새로 씀 — 포리스트팩토리 이번 주 표에 없는 다음 주 미국 생산자물가(12-15)·소매판매(12-16)·개인소비지출(12-23) 날짜와 FOMC·CPI 시각이 한 쪽에 나옴(ET). 공식 일정표(BLS)가 403일 때 1주·4주 창 안 물가 발표 날짜를 보는 대신 곳 — 페이지 확인일이 적혀 있어 바뀔 수 있음"
