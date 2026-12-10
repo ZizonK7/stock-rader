@@ -1181,3 +1181,33 @@ covers = ["coin_fund_flow_usdm"]
 official = false
 added = 2026-12-10
 note = "2026-12-10 수급 조사가 새로 씀 — farside가 403일 때 마지막 미국 장의 순유입(달러)이 바로 나온다(이날 12-08 장 +418.1백만 달러). 판단 때는 전날 미국 장 값이 아직 없을 수 있다(늦음)"
+
+[[place]]
+id = "P_polymarket_data_api"
+name = "폴리마켓 가격 이력 API (data-api, 금리 결정 시장 토큰별 일·주 이력, JSON)"
+url = "https://data-api.polymarket.com/v2/prices-history"
+angle = "일정·예상치"
+covers = ["S_q_rate_shift_up", "rate_hike_prob_1wk_ago_pct", "rate_hike_prob_pre_fomc_pct"]
+official = false
+added = 2026-12-11
+note = "2026-12-11 일정·예상치 조사가 새로 씀 — 옛 clob.polymarket.com/prices-history가 410(퇴역)이라 그 자리. 1월 인상 토큰의 1주 전(12-04 0.595)·결정 전(12-09 0.515) 값을 같은 출처로 받아 1주 변화를 잰다(L08). 판단 시각 뒤 값은 빼고 쓴다"
+
+[[place]]
+id = "P_treasury_daily_xml"
+name = "미국 재무부 일별 국채 금리(par yield curve, XML) — 2년물"
+url = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+angle = "일정·예상치"
+covers = ["S_q_rate_shift_up", "us2y_pct"]
+official = true
+added = 2026-12-11
+note = "2026-12-11 일정·예상치 조사가 새로 씀 — 공식 2년물 종가(12-03 4.86, 12-09 4.78, 12-10 4.78). 결정일 금리 반응(올리는 쪽 놀람인지)을 재는 둘째 출처. 달 파라미터를 바꿔 쓴다"
+
+[[place]]
+id = "P_binance_cms_announce"
+name = "바이낸스 공지 원문 API (bapi cms article detail, JSON)"
+url = "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=b189abea36314447886dcbdca573e88a"
+angle = "공시·뉴스"
+covers = ["S_q_exchange_hack"]
+official = true
+added = 2026-12-11
+note = "2026-12-11 코인 2차 조사가 새로 씀 — 공지 목록 화면(support/announcement)은 405로 막히지만 이 API는 curl로 열려 입출금 중단의 공식 사유(12-10 지갑 정비)를 확인했다. articleCode는 공지마다 다르다"
