@@ -64,3 +64,6 @@
 {"kind": "lesson", "id": "lesson:2026-12-10:4", "run": "2026-12-10", "root": "L13", "type": "같음", "reviews": ["review:2026-12-09:hand:360750:1"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-11:1", "run": "2026-12-11", "root": "L05", "type": "같음", "reviews": ["review:2026-12-04:hand:360750:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-11:2", "run": "2026-12-11", "root": "L13", "type": "같음", "reviews": ["review:2026-12-04:hand:491820:5", "review:2026-12-10:hand:360750:1"], "tried": {"나아짐": 0, "모름": 1, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-12:1", "run": "2026-12-12", "root": "L05", "type": "같음", "reviews": ["review:2026-12-05:hand:360750:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-12:2", "run": "2026-12-12", "root": "L06", "type": "같음", "reviews": ["review:2026-12-07:hand:051910:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-12:3", "run": "2026-12-12", "root": "L13", "type": "같음", "reviews": ["review:2026-12-11:hand:360750:1"], "tried": {"나아짐": 0, "모름": 1, "나빠짐": 0}}
