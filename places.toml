@@ -1211,3 +1211,23 @@ covers = ["S_q_exchange_hack"]
 official = true
 added = 2026-12-11
 note = "2026-12-11 코인 2차 조사가 새로 씀 — 공지 목록 화면(support/announcement)은 405로 막히지만 이 API는 curl로 열려 입출금 중단의 공식 사유(12-10 지갑 정비)를 확인했다. articleCode는 공지마다 다르다"
+
+[[place]]
+id = "P_naver_index_price_api"
+name = "네이버 증권 모바일 지수 일별 시세 API (코스피 종가·등락·시가·저가)"
+url = "https://m.stock.naver.com/api/index/KOSPI/price?pageSize=5&page=1"
+angle = "수급"
+covers = ["kospi_close_pt", "kospi_chg_pct"]
+official = false
+added = 2026-12-13
+note = "2026-12-13 수급 조사가 새로 씀 — curl로 열려 12-11 코스피 종가 5,064.32(−5.36%)·시가·저가와 12-10 종가를 받았다. 투자자별 순매수(P_naver_index_trend_api)와 같은 날짜의 지수 값을 맞춰 볼 때 쓴다"
+
+[[place]]
+id = "P_boj_schedule"
+name = "일본은행 금융정책회의 일정표 (영문)"
+url = "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+angle = "일정·예상치"
+covers = ["S_q_event_soon"]
+official = true
+added = 2026-12-13
+note = "2026-12-13 일정·예상치 조사가 새로 씀 — 열려 12-17~18 회의(12-18 결정)를 확인. 지금 조각의 '큰 일정'(미·한 금리·물가·고용)에는 안 들지만 주간 일정을 볼 때 참고"
