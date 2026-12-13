@@ -1231,3 +1231,23 @@ covers = ["S_q_event_soon"]
 official = true
 added = 2026-12-13
 note = "2026-12-13 일정·예상치 조사가 새로 씀 — 열려 12-17~18 회의(12-18 결정)를 확인. 지금 조각의 '큰 일정'(미·한 금리·물가·고용)에는 안 들지만 주간 일정을 볼 때 참고"
+
+[[place]]
+id = "P_finviz_econ_calendar"
+name = "Finviz 미국 경제 지표 주간 일정 (예상치·이전치)"
+url = "https://finviz.com/calendar/economic?dateFrom=2026-12-14"
+angle = "일정·예상치"
+covers = ["S_q_event_soon", "S_q_surprise", "ppi_mom_exp_pct", "retail_mom_exp_pct"]
+official = false
+added = 2026-12-14
+note = "2026-12-14 미국 묶음 2차 조사가 새로 씀 — 12-14~18 미국 지표(PPI·소매판매·엠파이어·필라델피아 연은)의 예상치·이전치가 한 화면에 나왔다(시각은 미국 동부 → KST +14시간). ForexFactory JSON과 같은 예상 평균이고 전망 최저~최고 범위는 없다(ask:2026-11-20:1 그대로). dateFrom을 바꿔 쓴다"
+
+[[place]]
+id = "P_upbit_candles_minutes_60"
+name = "업비트 원화 비트코인 1시간 봉 API"
+url = "https://api.upbit.com/v1/candles/minutes/60?market=KRW-BTC&count=72"
+angle = "간밤 반응"
+covers = ["coin_24h_pct"]
+official = false
+added = 2026-12-14
+note = "2026-12-14 간밤 반응 조사·비트코인 2차 조사가 새로 씀 — curl로 열려 24시간 전 봉 시가로 coin_24h_pct, 72시간 고가·저가·거래대금을 냈다. 일봉(P_upbit_candles_days)이 09:00 마감이라 주말·밤사이 흐름을 볼 때 쓴다"
