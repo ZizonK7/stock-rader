@@ -1251,3 +1251,13 @@ covers = ["coin_24h_pct"]
 official = false
 added = 2026-12-14
 note = "2026-12-14 간밤 반응 조사·비트코인 2차 조사가 새로 씀 — curl로 열려 24시간 전 봉 시가로 coin_24h_pct, 72시간 고가·저가·거래대금을 냈다. 일봉(P_upbit_candles_days)이 09:00 마감이라 주말·밤사이 흐름을 볼 때 쓴다"
+
+[[place]]
+id = "P_tradingeconomics_us"
+name = "트레이딩이코노믹스 미국 지표 페이지 (발표치·전망 — 지표마다 주소)"
+url = "https://tradingeconomics.com/united-states/producer-prices-change"
+angle = "일정·예상치"
+covers = ["S_q_surprise", "ppi_yoy_pct", "empire_state_pt"]
+official = false
+added = 2026-12-16
+note = "2026-12-16 일정 조사가 새로 씀. curl로 열리고 정적 본문에 발표치·전망(평균 하나)이 있다(예: united-states/ny-empire-state-manufacturing-index). 전망 최저~최고 범위와 일정 표는 없다 — surprise_z 범위는 따로 찾아야 한다. 같은 날 기사 제목('근원 PPI 쇼크')과 이 페이지 값(전년비 전망 하회)이 엇갈렸다"
