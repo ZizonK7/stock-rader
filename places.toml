@@ -1190,7 +1190,7 @@ angle = "일정·예상치"
 covers = ["S_q_rate_shift_up", "rate_hike_prob_1wk_ago_pct", "rate_hike_prob_pre_fomc_pct"]
 official = false
 added = 2026-12-11
-note = "2026-12-11 일정·예상치 조사가 새로 씀 — 옛 clob.polymarket.com/prices-history가 410(퇴역)이라 그 자리. 1월 인상 토큰의 1주 전(12-04 0.595)·결정 전(12-09 0.515) 값을 같은 출처로 받아 1주 변화를 잰다(L08). 판단 시각 뒤 값은 빼고 쓴다"
+note = "2026-12-11 일정·예상치 조사가 새로 씀 — 옛 clob.polymarket.com/prices-history가 410(퇴역)이라 그 자리. 1월 인상 토큰의 1주 전(12-04 0.595)·결정 전(12-09 0.515) 값을 같은 출처로 받아 1주 변화를 잰다(L08). 판단 시각 뒤 값은 빼고 쓴다. 2026-12-17 메인: 인자는 tokenId(market은 거절), interval=1w&fidelity=60이면 5분 간격 약 2,000개 — 1주 전 같은 시각 값(12-10 07:30 0.665)을 바로 읽었다"
 
 [[place]]
 id = "P_treasury_daily_xml"
@@ -1261,3 +1261,13 @@ covers = ["S_q_surprise", "ppi_yoy_pct", "empire_state_pt"]
 official = false
 added = 2026-12-16
 note = "2026-12-16 일정 조사가 새로 씀. curl로 열리고 정적 본문에 발표치·전망(평균 하나)이 있다(예: united-states/ny-empire-state-manufacturing-index). 전망 최저~최고 범위와 일정 표는 없다 — surprise_z 범위는 따로 찾아야 한다. 같은 날 기사 제목('근원 PPI 쇼크')과 이 페이지 값(전년비 전망 하회)이 엇갈렸다"
+
+[[place]]
+id = "P_census_marts"
+name = "미국 센서스국 월간 소매판매 속보 PDF (발표치·전월 대비)"
+url = "https://www.census.gov/retail/marts/www/marts_current.pdf"
+angle = "일정·예상치"
+covers = ["S_q_surprise", "retail_sales_mom_pct"]
+official = true
+added = 2026-12-17
+note = "2026-12-17 일정 조사가 새로 씀 — curl로 열려 12-16 22:30 KST 발표 11월 소매판매 전월 대비 0.0%를 원문으로 확인했다. 전망 평균·범위는 없어 surprise_z는 다른 곳(전망 범위)이 있어야 한다(ask:2026-11-20:1)"
