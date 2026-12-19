@@ -211,9 +211,11 @@ class Seeds(unittest.TestCase):
         # 2026-11-23 숫자 아닌 씨앗 S_q_stab_fund(Q_stab_fund_support — 증시 안정 기금 투입 결정),
         # 2026-11-27 숫자 아닌 씨앗 S_q_holiday_season(Q_holiday_season_up — 연말 계절 창),
         # 2026-12-04 숫자 씨앗 S_q_coin_drop_day(Q_big_drop_rebound — 큰 하루 하락 뒤 다음 봉 되오름),
-        # 2026-12-08 피드백 정리가 그 씨앗을 쪼개며 더한 숫자 조건 S_q_coin_drop_extreme(Q_big_drop_rebound_mid — 아주 큰 하락은 뺌)
+        # 2026-12-08 피드백 정리가 그 씨앗을 쪼개며 더한 숫자 조건 S_q_coin_drop_extreme(Q_big_drop_rebound_mid — 아주 큰 하락은 뺌),
+        # 2026-12-19 피드백 정리가 더한 종목마다 대 보는 씨앗 상태 S_q_buyback_new(Q_buyback_new_rel — 자기주식 취득 새 공시)
         self.assertEqual(RS.seed_states(raw), seeds | {"S_q_midterm_after", "S_q_margin_relief", "S_q_fear_spike", "S_q_stab_fund",
-                                                       "S_q_holiday_season", "S_q_coin_drop_day", "S_q_coin_drop_extreme"})
+                                                       "S_q_holiday_season", "S_q_coin_drop_day", "S_q_coin_drop_extreme",
+                                                       "S_q_buyback_new"})
         drop = next(h for h in raw["hypothesis"] if h["id"] == "Q_big_drop_rebound")
         self.assertEqual((drop["status"], drop["replaced_by"]), ("retired", ["Q_big_drop_rebound_mid"]))
         mid = next(h for h in raw["hypothesis"] if h["id"] == "Q_big_drop_rebound_mid")
