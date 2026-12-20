@@ -1331,3 +1331,13 @@ covers = ["S_q_overnight_gap", "kr_overnight_pct"]
 official = false
 added = 2026-12-20
 note = "2026-12-20 메인이 새로 씀 — 일요일 06:00 기사 본문에 금요일 밤 코스피200 야간선물 등락(+1.16%)과 EWY 등락이 함께 나온다. 조사 에이전트가 주말엔 야간선물 마감을 못 찾았다(12-19·20, ask:2026-11-27:1과 같은 막힘). 찾는 법: 네이버 뉴스 검색 최신순 '코스피200 야간선물'(curl로 연합 주소가 나옴). 주소는 날마다 다르다. 이 날 EWY(−2.64%)와 부호가 반대였다(분배락 아님 — 락일 12-15)"
+
+[[place]]
+id = "P_thriveinmarkets_holidays_2027"
+name = "Thrive in Markets 미국 거래소 휴장일표 2027 (thriveinmarkets.com)"
+url = "https://thriveinmarkets.com/calendar/dates/us-market-holidays-2027/"
+angle = "일정·예상치"
+covers = ["S_q_holiday_season"]
+official = false
+added = 2026-12-21
+note = "2026-12-21 일정·예상치 조사가 새로 씀 — curl로 열림, 2027-01-01(금) 신정 휴장이 보여 연말 계절 창의 끝날(1월 둘째 미국 거래일 = 1-05)을 정하는 데 썼다. 공식 거래소 페이지(P_nyse_holidays)는 302로 본문이 없어 대신 쓴다 — 공식 출처가 아니라 해마다 거래소 발표와 한 번 대조한다"
