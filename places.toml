@@ -1341,3 +1341,23 @@ covers = ["S_q_holiday_season"]
 official = false
 added = 2026-12-21
 note = "2026-12-21 일정·예상치 조사가 새로 씀 — curl로 열림, 2027-01-01(금) 신정 휴장이 보여 연말 계절 창의 끝날(1월 둘째 미국 거래일 = 1-05)을 정하는 데 썼다. 공식 거래소 페이지(P_nyse_holidays)는 302로 본문이 없어 대신 쓴다 — 공식 출처가 아니라 해마다 거래소 발표와 한 번 대조한다"
+
+[[place]]
+id = "P_naver_stock_polling_api"
+name = "네이버 실시간 종목 응답 — 정규장 종가와 NXT 애프터마켓(20:00까지)·장전 값 (JSON)"
+url = "https://polling.finance.naver.com/api/realtime/domestic/stock/005380"
+angle = "간밤 반응"
+covers = ["S_q_overnight_gap", "nxt_after_vs_regular_pct"]
+official = false
+added = 2026-12-22
+note = "2026-12-22 2차 조사(005380)가 새로 씀. 키 없이 열리고 전날 NXT 애프터마켓 마지막 값(20:00)과 오늘 장전 값이 나온다 — 종목 간밤 반응 재료(대상마다 아침 조사의 종목 '간밤' kind가 자주 비어 있음). 주소의 종목 코드만 바꿔 쓴다"
+
+[[place]]
+id = "P_naver_chart_api"
+name = "네이버 국내 종목 일봉 차트 응답 — 정규장 15:30 봉과 NXT 봉 구분 (JSON)"
+url = "https://api.stock.naver.com/chart/domestic/item/005380?periodType=day&count=3"
+angle = "공시·뉴스"
+covers = ["005380_chg_pct"]
+official = false
+added = 2026-12-22
+note = "2026-12-22 공시·뉴스 조사가 새로 씀. 정규장 등락(15:30 봉)과 NXT 포함 값을 가를 수 있다 — 네이버 수급 표·통합 응답의 종가가 서로 어긋나는 일(12-22 아침 조사 다수가 적음)을 대조할 때 쓴다"
