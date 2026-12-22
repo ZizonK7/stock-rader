@@ -78,3 +78,5 @@
 {"kind": "lesson", "id": "lesson:2026-12-18:2", "run": "2026-12-18", "root": "L06", "type": "같음", "reviews": ["review:2026-12-11:hand:360750:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-19:1", "run": "2026-12-19", "root": "L10", "type": "같음", "reviews": ["review:2026-12-12:hand:360750:5"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
 {"kind": "lesson", "id": "lesson:2026-12-19:2", "run": "2026-12-19", "root": "L06", "type": "같음", "reviews": ["review:2026-12-18:hand:090430:1"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-22:1", "run": "2026-12-22", "root": "L10", "type": "같음", "reviews": ["review:2026-12-15:hand:360750:5"], "tried": {"나아짐": 0, "모름": 1, "나빠짐": 0}}
+{"kind": "lesson", "id": "lesson:2026-12-22:2", "run": "2026-12-22", "root": "L16", "type": "같음", "reviews": ["review:2026-12-20:hand:KRW-BTC:1"], "tried": {"나아짐": 0, "모름": 0, "나빠짐": 0}}
