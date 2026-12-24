@@ -1411,3 +1411,13 @@ covers = ["S_q_surprise", "surprise_z"]
 official = false
 added = 2026-12-24
 note = "2026-12-24 일정·예상치 조사가 새로 씀 — 11월 PCE 예고 기사가 출처별 전망(Reuters 3.3%·FactSet 3.2%)을 준다. 출처 사이의 차이는 전망 최저~최고 범위가 아니라(ask:2026-11-20:1) surprise_z의 분모로 쓰지 않는다"
+
+[[place]]
+id = "P_weeklytoday_close"
+name = "위클리오늘 코스피 마감 기사 (기관 세부 — 금융투자·사모·투신·연기금 등 순매수)"
+url = "http://www.weeklytoday.com/news/articleView.html?idxno=806903"
+angle = "수급"
+covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m", "kr_private_fund_net_krw100m", "kr_fininv_net_krw100m"]
+official = false
+added = 2026-12-25
+note = "2026-12-25 메인이 새로 씀 — curl로 본문이 열림. 네이버 지수 API는 기관을 한 칸으로만 주고 거래소 자료(P_krx)는 이 환경에서 0으로 와서, 공적 기금 씨앗의 통로 값(연기금 등·투신·사모 순매수, 억 원)을 이 매체의 마감 기사에서 읽는다. 새 날짜 기사는 네이버 뉴스 검색에서 '코스피 마감 기관 연기금 순매수 위클리오늘'로 찾는다"
