@@ -1421,3 +1421,23 @@ covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m
 official = false
 added = 2026-12-25
 note = "2026-12-25 메인이 새로 씀 — curl로 본문이 열림. 네이버 지수 API는 기관을 한 칸으로만 주고 거래소 자료(P_krx)는 이 환경에서 0으로 와서, 공적 기금 씨앗의 통로 값(연기금 등·투신·사모 순매수, 억 원)을 이 매체의 마감 기사에서 읽는다. 새 날짜 기사는 네이버 뉴스 검색에서 '코스피 마감 기관 연기금 순매수 위클리오늘'로 찾는다"
+
+[[place]]
+id = "P_thriveinmarkets_nfp_2027"
+name = "미국 고용보고서 2027년 발표일 표 (thriveinmarkets)"
+url = "https://thriveinmarkets.com/calendar/dates/nfp-2027/"
+angle = "일정·예상치"
+covers = ["S_q_event_soon"]
+official = false
+added = 2026-12-26
+note = "2026-12-26 일정 조사가 새로 씀 — curl로 열림. 미 노동통계국 일정(P_bls_schedule)은 이 환경에서 막혀 1년치 고용 발표일(UTC)을 여기서 읽는다(첫 값 2027-01-08 13:30 UTC = 22:30 KST). 4주 창 안 발표일을 미리 볼 때 쓴다(ask:2026-11-29:1)"
+
+[[place]]
+id = "P_thriveinmarkets_cpi_2027"
+name = "미국 소비자물가 2027년 발표일 표 (thriveinmarkets)"
+url = "https://thriveinmarkets.com/calendar/dates/cpi-2027/"
+angle = "일정·예상치"
+covers = ["S_q_event_soon"]
+official = false
+added = 2026-12-26
+note = "2026-12-26 일정 조사가 새로 씀 — curl로 열림. 1년치 소비자물가 발표일(UTC)(첫 값 2027-01-13 13:30 UTC = 22:30 KST). P_bls_schedule이 막혀 대신 본다"
