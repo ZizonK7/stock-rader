@@ -1330,7 +1330,7 @@ angle = "간밤 반응"
 covers = ["S_q_overnight_gap", "kr_overnight_pct"]
 official = false
 added = 2026-12-20
-note = "2026-12-20 메인이 새로 씀 — 일요일 06:00 기사 본문에 금요일 밤 코스피200 야간선물 등락(+1.16%)과 EWY 등락이 함께 나온다. 조사 에이전트가 주말엔 야간선물 마감을 못 찾았다(12-19·20, ask:2026-11-27:1과 같은 막힘). 찾는 법: 네이버 뉴스 검색 최신순 '코스피200 야간선물'(curl로 연합 주소가 나옴). 주소는 날마다 다르다. 이 날 EWY(−2.64%)와 부호가 반대였다(분배락 아님 — 락일 12-15)"
+note = "2026-12-20 메인이 새로 씀 — 일요일 06:00 기사 본문에 금요일 밤 코스피200 야간선물 등락(+1.16%)과 EWY 등락이 함께 나온다. 조사 에이전트가 주말엔 야간선물 마감을 못 찾았다(12-19·20, ask:2026-11-27:1과 같은 막힘). 찾는 법: 네이버 뉴스 검색 최신순 '코스피200 야간선물'(curl로 연합 주소가 나옴). 주소는 날마다 다르다. 이 날 EWY(−2.64%)와 부호가 반대였다(분배락 아님 — 락일 12-15). 2026-12-27 일요일 06:00 기사에도 12-24 밤 값(−0.22%)이 있었다 — 네이버 종목 뉴스 API(P_naver_stock_news_api)의 큰 종목 목록에서 '[마켓인사이트]' 제목으로 바로 보인다"
 
 [[place]]
 id = "P_thriveinmarkets_holidays_2027"
@@ -1441,3 +1441,53 @@ covers = ["S_q_event_soon"]
 official = false
 added = 2026-12-26
 note = "2026-12-26 일정 조사가 새로 씀 — curl로 열림. 1년치 소비자물가 발표일(UTC)(첫 값 2027-01-13 13:30 UTC = 22:30 KST). P_bls_schedule이 막혀 대신 본다"
+
+[[place]]
+id = "P_naver_news_article"
+name = "네이버 뉴스 기사 본문 (n.news.naver.com)"
+url = "https://n.news.naver.com/mnews/article/001/0016521220"
+angle = "공시·뉴스"
+covers = ["S_q_rating_cut", "S_q_overnight_gap", "S_q_public_fund_buy"]
+official = false
+added = 2026-12-27
+note = "2026-12-27 2차 조사와 메인이 새로 씀 — curl -L로 본문(id=dic_area)과 발행 시각이 열린다. Google 뉴스 링크는 본문이 안 열리므로 네이버 뉴스 검색(P_naver_news_search)에서 주소를 찾아 여기서 본문을 대조한다. 한 건은 시간 초과(언론사 011)"
+
+[[place]]
+id = "P_crossref_api"
+name = "Crossref 논문 서지·초록 (JSON)"
+url = "https://api.crossref.org/works/10.1111/0022-1082.00322"
+angle = "공시·뉴스"
+covers = ["S_q_rating_cut"]
+official = false
+added = 2026-12-27
+note = "2026-12-27 2차 조사가 새로 씀 — 키 없이 열림. doi로 제목·학술지·쪽·초록을 한 번에 확인해 씨앗의 근거 문헌이 실제로 있는지 볼 때 쓴다(초록이 없는 논문도 있다)"
+
+[[place]]
+id = "P_koreascience"
+name = "KoreaScience 국내 학술지 초록"
+url = "https://koreascience.kr/article/JAKO200508508072509.page?lang=en"
+angle = "공시·뉴스"
+covers = ["S_q_rating_cut", "S_q_buyback_new"]
+official = false
+added = 2026-12-27
+note = "2026-12-27 2차 조사가 새로 씀 — 재무관리연구 같은 국내 학술지 초록이 curl로 열린다. 한글·영어 초록이 서로 다를 수 있어 둘 다 읽는다"
+
+[[place]]
+id = "P_ideas_repec"
+name = "RePEc 논문 서지·초록 (ideas.repec.org)"
+url = "https://ideas.repec.org/a/bla/jfinan/v57y2002i6p2595-2617.html"
+angle = "공시·뉴스"
+covers = ["S_q_buyback_new", "S_q_rating_cut"]
+official = false
+added = 2026-12-27
+note = "2026-12-19·26·27 2차 조사가 근거 문헌 확인에 씀 — curl로 열림. 초록이 없는 쪽도 있다(그때는 P_crossref_api). econpapers.repec.org는 넘겨주기로 막힘"
+
+[[place]]
+id = "P_theblock_article"
+name = "The Block 기사 본문"
+url = "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+angle = "공시·뉴스"
+covers = ["S_q_exchange_hack"]
+official = false
+added = 2026-12-27
+note = "2026-12-27 공시·뉴스 조사가 새로 씀 — RSS(P_theblock_rss)의 기사 주소를 curl로 열면 본문이 나온다. 거래소 사고의 피해 규모와 옛 사건인지 새 사건인지를 가를 때 본문을 읽는다"
