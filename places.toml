@@ -552,10 +552,10 @@ id = "P_naver_news_search"
 name = "네이버 뉴스 검색 (최신순) — 한국 기사 제목·발행 시각"
 url = "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80+%EA%B8%88%ED%86%B5%EC%9C%84&sort=1"
 angle = "공시·뉴스"
-covers = ["S_q_rate_up", "S_q_rate_shift_up"]
+covers = ["S_q_rate_up", "S_q_rate_shift_up", "S_q_overnight_gap", "kr_overnight_pct"]
 official = false
 added = 2026-10-30
-note = "2026-10-30 조사에서 처음 써 쓸모 있었다. 한은 금통위 전망 기사를 최신순으로 볼 수 있다. 확률 숫자는 없다"
+note = "2026-10-30 조사에서 처음 써 쓸모 있었다. 한은 금통위 전망 기사를 최신순으로 볼 수 있다. 확률 숫자는 없다. 2026-12-28: 코스피200 야간선물 마감 값을 여기서 찾았다 — query에 '코스피200 야간선물'(URL 인코딩), 뒤에 &sort=1&pd=4(최근 하루)를 붙여 curl로 받고, 나온 n.news.naver.com 기사 주소를 다시 curl로 열어 본문에서 '야간' 낱말 둘레를 읽는다(휴장 뒤엔 주간 전망 기사에 마지막 야간 세션 값이 있다)"
 
 [[place]]
 id = "P_asiae_fnguide"
@@ -1491,3 +1491,23 @@ covers = ["S_q_exchange_hack"]
 official = false
 added = 2026-12-27
 note = "2026-12-27 공시·뉴스 조사가 새로 씀 — RSS(P_theblock_rss)의 기사 주소를 curl로 열면 본문이 나온다. 거래소 사고의 피해 규모와 옛 사건인지 새 사건인지를 가를 때 본문을 읽는다"
+
+[[place]]
+id = "P_naver_research_api"
+name = "네이버 증권 종목 리포트 목록·상세 (모바일 JSON)"
+url = "https://m.stock.naver.com/api/research/stock/005930?pageSize=20&page=1"
+angle = "공시·뉴스"
+covers = ["S_q_target_up"]
+official = false
+added = 2026-12-28
+note = "2026-12-28 메인이 처음 씀 — 목록의 종목코드를 바꾸면 그 회사 리포트(증권사·날짜·researchId)가 나오고, https://m.stock.naver.com/api/research/company/<researchId>에 goalPrice(목표주가)·opinion(투자의견)·priceAtWriteDate가 있다. 같은 증권사의 앞 리포트와 견주면 목표를 올렸나 내렸나를 숫자로 잴 수 있다"
+
+[[place]]
+id = "P_kcmi_report"
+name = "자본시장연구원 보고서 (kcmi.re.kr)"
+url = "https://www.kcmi.re.kr/report/report_view?report_no=2255"
+angle = "공시·뉴스"
+covers = ["S_q_target_up"]
+official = false
+added = 2026-12-28
+note = "2026-12-28 메인이 처음 씀 — 국내 주식 실증 연구의 요약과 본문이 웹 화면에 그대로 열린다(curl). 씨앗 조각을 세우기 전에 해외 문헌이 국내에서도 서는지 찾아볼 곳"

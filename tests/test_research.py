@@ -215,10 +215,11 @@ class Seeds(unittest.TestCase):
         # 2026-12-19 피드백 정리가 더한 종목마다 대 보는 씨앗 상태 S_q_buyback_new(Q_buyback_new_rel — 자기주식 취득 새 공시)
         # 2026-12-24 매일 실행 2차 조사가 더한 씨앗 상태 S_q_public_fund_buy(Q_public_fund_buying — 공적 기금의 새 국내 주식 매수 시작)
         # 2026-12-27 매일 실행 2차 조사가 더한 종목마다 대 보는 씨앗 상태 S_q_rating_cut(Q_rating_cut_rel — 신용등급 새 강등)
+        # 2026-12-28 매일 실행 메인이 더한 종목마다 대 보는 씨앗 상태 S_q_target_up(Q_target_up_rel — 증권사 목표주가 상향)
         # 2026-12-27 피드백 정리가 Q_midterm_after를 은퇴시킴(다음 '예'가 4년 뒤) — 그 상태 S_q_midterm_after는 이제 씨앗 상태가 아니고 묻지 않는다
         self.assertEqual(RS.seed_states(raw), seeds | {"S_q_margin_relief", "S_q_fear_spike", "S_q_stab_fund",
                                                        "S_q_holiday_season", "S_q_coin_drop_day", "S_q_coin_drop_extreme",
-                                                       "S_q_buyback_new", "S_q_public_fund_buy", "S_q_rating_cut"})
+                                                       "S_q_buyback_new", "S_q_public_fund_buy", "S_q_rating_cut", "S_q_target_up"})
         mid_after = next(h for h in raw["hypothesis"] if h["id"] == "Q_midterm_after")
         self.assertEqual((mid_after["status"], mid_after["replaced_by"]), ("retired", ["Q_holiday_season_up"]))
         drop = next(h for h in raw["hypothesis"] if h["id"] == "Q_big_drop_rebound")
