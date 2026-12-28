@@ -275,7 +275,7 @@ angle = "간밤 반응"
 covers = ["S_q_rate_up", "S_q_overnight_gap", "kr_overnight_pct"]
 official = false
 added = 2026-10-23
-note = "2026-10-23 새로 시도: 금통위 결과·속보가 판단 시각 직전까지 나온다"
+note = "2026-10-23 새로 시도: 금통위 결과·속보가 판단 시각 직전까지 나온다. 2026-12-29: 아침마다 올라오는 '[오늘의 증시]' 기사(12-29는 07:25 발행) 본문에 코스피 야간선물 마감 등락 %·해외 상장 한국 묶음·필라델피아 반도체 등락이 한 문장으로 나온다(12-28·29 이틀 확인) — 네이버 뉴스 검색(P_naver_news_search)에서 '코스피 야간선물 <일>일' 최신순으로 주소를 찾아 n.news.naver.com 본문을 curl로 연다"
 
 [[place]]
 id = "P_coinbase_spot"
@@ -1511,3 +1511,23 @@ covers = ["S_q_target_up"]
 official = false
 added = 2026-12-28
 note = "2026-12-28 메인이 처음 씀 — 국내 주식 실증 연구의 요약과 본문이 웹 화면에 그대로 열린다(curl). 씨앗 조각을 세우기 전에 해외 문헌이 국내에서도 서는지 찾아볼 곳"
+
+[[place]]
+id = "P_thereport_close"
+name = "더리포트 코스피 마감 기사 (기관 세부 — 금융투자·보험·투신·연기금 순매수)"
+url = "https://www.thereport.co.kr/news/articleView.html?idxno=94777"
+angle = "수급"
+covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m", "kr_fininv_net_krw100m"]
+official = false
+added = 2026-12-29
+note = "2026-12-29 메인이 새로 씀 — curl로 본문이 열림. 연합뉴스 거래소 증시 브리프를 인용해 마감 기준 기관 세부를 준다. 위클리오늘 기사(P_weeklytoday_close)에 세부가 없는 날(12-28)의 대신 — 값이 조금 다를 수 있어 두 곳을 섞어 합할 때 적는다. 새 날짜 기사는 네이버 뉴스 검색에서 '투신 연기금 순매수 코스피 <일>일'로 찾는다"
+
+[[place]]
+id = "P_asiae_close"
+name = "아시아경제 코스피 마감 기사 (기관 세부 — 금융투자·사모펀드·투신·연기금 등 순매수)"
+url = "https://view.asiae.co.kr/article/2026122815494349554"
+angle = "수급"
+covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m", "kr_private_fund_net_krw100m", "kr_fininv_net_krw100m"]
+official = false
+added = 2026-12-29
+note = "2026-12-29 메인이 새로 씀 — curl로 본문이 열림. 장 마감 20분 뒤(15:49) 기사 한 단락에 기관 네 몫이 모두 있다(12-28: 더리포트 값과 8억 원 안쪽으로 같음). 네이버 뉴스 본문 주소(n.news.naver.com 277)는 시간 초과라 view.asiae.co.kr로 연다. 새 날짜 기사는 네이버 뉴스 검색에서 '투신 연기금 순매수 코스피 <일>일'로 찾는다"
