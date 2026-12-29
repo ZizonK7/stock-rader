@@ -1531,3 +1531,13 @@ covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m
 official = false
 added = 2026-12-29
 note = "2026-12-29 메인이 새로 씀 — curl로 본문이 열림. 장 마감 20분 뒤(15:49) 기사 한 단락에 기관 네 몫이 모두 있다(12-28: 더리포트 값과 8억 원 안쪽으로 같음). 네이버 뉴스 본문 주소(n.news.naver.com 277)는 시간 초과라 view.asiae.co.kr로 연다. 새 날짜 기사는 네이버 뉴스 검색에서 '투신 연기금 순매수 코스피 <일>일'로 찾는다"
+
+[[place]]
+id = "P_00news"
+name = "공공뉴스(00news) 증시 마감 기사 (기관 세부 — 투신·연기금 등 순매수)"
+url = "http://www.00news.co.kr/news/articleView.html?idxno=109150"
+angle = "수급"
+covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m"]
+official = false
+added = 2026-12-30
+note = "2026-12-30 2차 조사가 새로 씀, 메인이 curl로 본문 확인(12-29 투신 +2,695·연기금 등 +2,460억 — 위클리오늘·더리포트와 같음). 지난 날 기사(11-30·12-04·12-08·12-15·12-17)에도 투신·연기금 값이 있어 기금 운용 시작 전 4주를 채울 때 쓴다. 유가증권과 코스닥 문단을 가려 읽을 것"
