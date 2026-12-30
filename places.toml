@@ -1541,3 +1541,23 @@ covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m
 official = false
 added = 2026-12-30
 note = "2026-12-30 2차 조사가 새로 씀, 메인이 curl로 본문 확인(12-29 투신 +2,695·연기금 등 +2,460억 — 위클리오늘·더리포트와 같음). 지난 날 기사(11-30·12-04·12-08·12-15·12-17)에도 투신·연기금 값이 있어 기금 운용 시작 전 4주를 채울 때 쓴다. 유가증권과 코스닥 문단을 가려 읽을 것"
+
+[[place]]
+id = "P_businesskorea_close"
+name = "비즈니스코리아 [마감 시황] (기관 세부 — 금융투자·사모·투신·연기금 등 순매수)"
+url = "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012"
+angle = "수급"
+covers = ["S_q_public_fund_buy", "kr_pension_net_krw100m", "kr_trust_net_krw100m", "kr_private_fund_net_krw100m", "kr_fininv_net_krw100m"]
+official = false
+added = 2026-12-31
+note = "2026-12-31 수급 조사가 새로 찾고 메인이 curl로 본문 확인 — 기관 여덟 몫이 한 문단에 다 있다(12-30: 금융투자 −8,156.1·사모 −4,273.1·투신 −433·연기금 등 +3,331.3억, 위클리오늘과 7억 원 안쪽으로 같음). 위클리오늘 기사가 투신을 적지 않은 날 이곳으로 채운다. 유가증권과 코스닥 문단을 가려 읽을 것"
+
+[[place]]
+id = "P_fomc_minutes"
+name = "연준 회의 의사록 본문 (federalreserve.gov)"
+url = "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+angle = "일정·예상치"
+covers = ["S_q_rate_shift_up", "S_q_rate_up"]
+official = true
+added = 2026-12-31
+note = "2026-12-31 일정·예상치 조사가 새로 씀, 메인이 curl로 본문 확인. 회의 3주 뒤 수요일 14:00 미국 동부(겨울 04:00 KST)에 나오고 주소의 날짜는 회의 마지막 날. 기사 제목의 '일부 빅스텝'은 본문에서 'a couple of participants'(두엇)였다 — 매파 정도는 제목이 아니라 본문과 발표 뒤 금리·인상 확률 움직임으로 읽는다(L08)"
