@@ -1500,7 +1500,7 @@ angle = "공시·뉴스"
 covers = ["S_q_target_up"]
 official = false
 added = 2026-12-28
-note = "2026-12-28 메인이 처음 씀 — 목록의 종목코드를 바꾸면 그 회사 리포트(증권사·날짜·researchId)가 나오고, https://m.stock.naver.com/api/research/company/<researchId>에 goalPrice(목표주가)·opinion(투자의견)·priceAtWriteDate가 있다. 같은 증권사의 앞 리포트와 견주면 목표를 올렸나 내렸나를 숫자로 잴 수 있다"
+note = "2026-12-28 메인이 처음 씀 — 목록의 종목코드를 바꾸면 그 회사 리포트(증권사·날짜·researchId)가 나오고, https://m.stock.naver.com/api/research/company/<researchId>에 goalPrice(목표주가)·opinion(투자의견)·priceAtWriteDate가 있다. 같은 증권사의 앞 리포트와 견주면 목표를 올렸나 내렸나를 숫자로 잴 수 있다. 2026-12-30: 기사 제목의 '목표가 n%↑'는 앞 목표 대비가 아닐 수 있다 — 12-29 한 회사의 '40.8%↑'는 처음 다루기 시작한 보고서라 앞 목표가 없었다. 목록의 previewContent에서 '커버리지 개시'인지 본다"
 
 [[place]]
 id = "P_kcmi_report"
