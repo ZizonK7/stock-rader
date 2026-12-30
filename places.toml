@@ -1561,3 +1561,13 @@ covers = ["S_q_rate_shift_up", "S_q_rate_up"]
 official = true
 added = 2026-12-31
 note = "2026-12-31 일정·예상치 조사가 새로 씀, 메인이 curl로 본문 확인. 회의 3주 뒤 수요일 14:00 미국 동부(겨울 04:00 KST)에 나오고 주소의 날짜는 회의 마지막 날. 기사 제목의 '일부 빅스텝'은 본문에서 'a couple of participants'(두엇)였다 — 매파 정도는 제목이 아니라 본문과 발표 뒤 금리·인상 확률 움직임으로 읽는다(L08)"
+
+[[place]]
+id = "P_einfomax_poll"
+name = "[인포맥스 POLL] 국내 지표 전망 (기관별 전망의 평균·최저·최고)"
+url = "https://news.einfomax.co.kr/news/articleView.html?idxno=4451387"
+angle = "일정·예상치"
+covers = ["S_q_surprise", "surprise_z"]
+official = false
+added = 2026-12-31
+note = "2026-12-31 메인이 새로 씀 — curl로 본문이 열림. 발표 사흘쯤 전에 기관 11곳의 평균과 최저~최고를 준다(12월 소비자물가 평균 2.69%, 2.5~2.9%). 이데일리 설문(n.news.naver.com 018)도 중간값·범위를 같이 준다. ask:2026-11-20:1이 찾던 '전망 최저~최고 범위'를 국내 물가에서는 여기서 받을 수 있다 — 네이버 뉴스 검색 '인포맥스 POLL <지표>'. 미국 지표는 아직 없음"
