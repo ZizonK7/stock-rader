@@ -1581,3 +1581,13 @@ covers = ["coin_fund_flow_usdm"]
 official = false
 added = 2027-01-02
 note = "2027-01-02 수급 조사가 새로 찾고 메인이 curl로 확인 — 날짜마다 netFlowUsd와 상품별 값이 2024년부터 한 표에 있다(12-29 −12.6·12-30 +53.1백만 달러로 P_tftc_latest_json과 같음). 2025년 같은 날짜와 섞이지 않게 날짜를 보고 읽는다. 미국 휴장 뒤에는 새 줄이 하루 이틀 늦는다(1-02 아침에 12-31 줄이 아직 없었다)"
+
+[[place]]
+id = "P_hyperliquid_xyz"
+name = "쉬는 날에도 도는 온체인 지수·원자재·국내 종목 무기한 선물 값 (Hyperliquid xyz 시장 API)"
+url = "https://api.hyperliquid.xyz/info"
+angle = "간밤 반응"
+covers = ["S_q_overnight_gap", "us_large_fut_pct", "oil_pct"]
+official = false
+added = 2027-01-02
+note = "2027-01-02 다시 보기 조사가 알린 기사(토큰포스트 08:30)를 보고 메인이 새로 씀 — 키 없이 POST {\"type\":\"metaAndAssetCtxs\",\"dex\":\"xyz\"}로 markPx·prevDayPx(24시간 전)를 받는다. KR200·EWY·SKHX·SMSN·SP500·XYZ100·CL·BRENTOIL·KRW가 있다. 주말·휴장에 지수 선물이 멈췄을 때 반응을 볼 수 있는 유일한 곳이라 낡은 야간선물 값(L14, ask:2026-11-23:1·2026-11-24:f1)을 다시 잴 후보다. 약한 점: KR200은 하루 거래가 10만 달러쯤으로 얇고, 다음 장 시가와 얼마나 맞는지 아직 견준 적이 없다 — 2027-01-04 시가와 처음 견줄 것"
